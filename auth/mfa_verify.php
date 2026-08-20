@@ -168,5 +168,10 @@ document.getElementById('mfaForm').addEventListener('submit', function () {
     btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Verifying…';
 });
 </script>
+<!-- Vercel Speed Insights -->
+<script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>
